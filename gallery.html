@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Radikal Surf School Gökçeada Kefalos Plajı windsurf, kitesurf ve wingfoil fotoğraf galerisi."
+    />
+    <title>Galeri | Radikal Surf School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <span>Galeri</span>
+    </div>
+
+    <header class="site-header detail-header" data-header>
+      <a class="brand" href="index.html" aria-label="Radikal Surf School ana sayfa">
+        <img class="brand-logo" src="assets/img/logo.jpg" alt="" />
+        <span>Radikal Surf School</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Menüyü aç veya kapat"
+        aria-expanded="false"
+        data-nav-toggle
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="index.html#egitimler">Eğitimler</a>
+        <a href="windsurf.html">Windsurf</a>
+        <a href="kitesurf.html">Kitesurf</a>
+        <a href="index.html#kampanya">Kampanya</a>
+        <a href="index.html#kiralama">Kiralama</a>
+        <a href="gallery.html" aria-current="page">Galeri</a>
+        <a href="index.html#iletisim">İletişim</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="gallery-page-hero">
+        <img
+          class="hero-image"
+          src="assets/img/hero-gokceada.jpg"
+          alt="Gökçeada Kefalos Plajı'nda rüzgar sporları"
+          fetchpriority="high"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-current" aria-hidden="true"></div>
+
+        <div class="gallery-page-content">
+          <a class="back-link reveal" href="index.html">Ana sayfaya dön</a>
+          <p class="eyebrow reveal">Radikal Surf galerisi</p>
+          <h1 class="reveal">Kefalos'tan rüzgar dolu kareler.</h1>
+          <p class="hero-copy reveal">
+            Windsurf başlangıç derslerinden kitesurf sürüşlerine, ekipman
+            hazırlığından Kefalos sahiline kadar Radikal Surf School atmosferi.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button primary" href="tel:+905322715859">Rezervasyon için ara</a>
+            <a class="button ghost" href="#fotograflar">Fotoğrafları gör</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery gallery-page section-pad" id="fotograflar">
+        <div class="section-head reveal">
+          <p class="eyebrow">Fotoğraflar</p>
+          <h2>Windsurf, kitesurf ve Kefalos enerjisi.</h2>
+        </div>
+
+        <div class="gallery-filter-row reveal" aria-label="Galeri kategorileri">
+          <span>Windsurf</span>
+          <span>Kitesurf</span>
+          <span>Wingfoil</span>
+          <span>Kefalos Plajı</span>
+        </div>
+
+        <div class="gallery-grid gallery-showcase" aria-label="Radikal Surf School fotoğraf galerisi">
+          <button
+            class="gallery-item wide reveal"
+            type="button"
+            data-full="assets/img/service-windsurf-updated.jpeg"
+            data-caption="Kefalos'ta windsurf sürüşü"
+          >
+            <img src="assets/img/service-windsurf-updated.jpeg" alt="Kefalos'ta windsurf yapan sporcu" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item tall reveal"
+            type="button"
+            data-full="assets/img/kitesurf-extra-07.jpeg"
+            data-caption="Kefalos kıyısında kitesurf"
+          >
+            <img src="assets/img/kitesurf-extra-07.jpeg" alt="Kefalos kıyısında kitesurf yapan sporcu" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/service-wingfoil.jpg"
+            data-caption="Wingfoil deneyimi"
+          >
+            <img src="assets/img/service-wingfoil.jpg" alt="Denizde wingfoil yapan sporcu" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item wide reveal"
+            type="button"
+            data-full="assets/img/gallery-extra-wing-01.jpeg"
+            data-caption="Kefalos'ta wing hazırlığı"
+          >
+            <img src="assets/img/gallery-extra-wing-01.jpeg" alt="Kefalos'ta wing ekipmanıyla sahil hazırlığı" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item tall reveal"
+            type="button"
+            data-full="assets/img/gallery-extra-wing-02.jpeg"
+            data-caption="Wing ekipmanıyla su üstünde deneme"
+          >
+            <img src="assets/img/gallery-extra-wing-02.jpeg" alt="Wing ekipmanıyla su üstünde deneme yapan öğrenci" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/gallery-extra-team-01.jpeg"
+            data-caption="Radikal Surf ekibi sahilde"
+          >
+            <img src="assets/img/gallery-extra-team-01.jpeg" alt="Radikal Surf eğitmeni sahilde" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/hero-gokceada.jpg"
+            data-caption="Gökçeada Kefalos Plajı"
+          >
+            <img src="assets/img/hero-gokceada.jpg" alt="Gökçeada Kefalos Plajı genel görünüm" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item wide reveal"
+            type="button"
+            data-full="assets/img/windsurf-extra-01.jpeg"
+            data-caption="Sahilde windsurf hazırlığı"
+          >
+            <img src="assets/img/windsurf-extra-01.jpeg" alt="Sahilde windsurf hazırlığı" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/windsurf-extra-02.jpeg"
+            data-caption="Eğitmen eşliğinde windsurf dersi"
+          >
+            <img src="assets/img/windsurf-extra-02.jpeg" alt="Eğitmen eşliğinde windsurf dersi" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/windsurf-extra-03.jpeg"
+            data-caption="Suda başlangıç windsurf çalışması"
+          >
+            <img src="assets/img/windsurf-extra-03.jpeg" alt="Suda başlangıç windsurf çalışması" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item tall reveal"
+            type="button"
+            data-full="assets/img/gallery-extra-windsurf-family-01.jpeg"
+            data-caption="Aileyle windsurf keyfi"
+          >
+            <img src="assets/img/gallery-extra-windsurf-family-01.jpeg" alt="Aileyle windsurf keyfi" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item tall reveal"
+            type="button"
+            data-full="assets/img/windsurf-extra-04.jpeg"
+            data-caption="Grup windsurf eğitimi"
+          >
+            <img src="assets/img/windsurf-extra-04.jpeg" alt="Grup windsurf eğitimi" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/windsurf-extra-05.jpeg"
+            data-caption="Sahilde teknik hazırlık"
+          >
+            <img src="assets/img/windsurf-extra-05.jpeg" alt="Sahilde teknik hazırlık" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/kitesurf-extra-01.jpeg"
+            data-caption="Kitesurf atlayışı"
+          >
+            <img src="assets/img/kitesurf-extra-01.jpeg" alt="Kitesurf atlayışı" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/kitesurf-extra-02.jpeg"
+            data-caption="Kite kontrol çalışması"
+          >
+            <img src="assets/img/kitesurf-extra-02.jpeg" alt="Kite kontrol çalışması" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item wide reveal"
+            type="button"
+            data-full="assets/img/kitesurf-extra-03.jpeg"
+            data-caption="Kitesurf sürüşü"
+          >
+            <img src="assets/img/kitesurf-extra-03.jpeg" alt="Denizde kitesurf yapan sporcu" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/kitesurf-extra-04.jpeg"
+            data-caption="Kitesurf hız ve kontrol"
+          >
+            <img src="assets/img/kitesurf-extra-04.jpeg" alt="Kitesurf hız ve kontrol" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/kitesurf-extra-05.jpeg"
+            data-caption="Kite ekipman anlatımı"
+          >
+            <img src="assets/img/kitesurf-extra-05.jpeg" alt="Kite ekipman anlatımı" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-full="assets/img/kitesurf-extra-06.jpeg"
+            data-caption="Dalga üstünde kitesurf"
+          >
+            <img src="assets/img/kitesurf-extra-06.jpeg" alt="Dalga üstünde kitesurf yapan sporcu" loading="lazy" />
+          </button>
+          <button
+            class="gallery-item wide reveal"
+            type="button"
+            data-full="assets/img/gallery-08.jpeg"
+            data-caption="Windsurf ekipmanıyla Kefalos suyunda çalışma"
+          >
+            <img src="assets/img/gallery-08.jpeg" alt="Windsurf ekipmanı ile suda çalışma" loading="lazy" />
+          </button>
+        </div>
+      </section>
+
+      <section class="detail-cta section-pad">
+        <div class="section-head reveal">
+          <p class="eyebrow">Rüzgara hazır mısın?</p>
+          <h2>Ders ve ekipman için sahadan bilgi al.</h2>
+        </div>
+        <div class="detail-text reveal">
+          <p>
+            Galeride gördüğün dersler ve sürüşler için rezervasyon, kampanya ve
+            kiralama detaylarını telefon ya da WhatsApp üzerinden hızlıca sorabilirsin.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="tel:+905322715859">Ara</a>
+            <a class="button dark" href="https://wa.me/905322715859" target="_blank" rel="noreferrer">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Radikal Surf School</span>
+      <span>Gökçeada Kefalos Plajı</span>
+      <a href="https://www.instagram.com/radikalsurfgokceada/" target="_blank" rel="noreferrer">@radikalsurfgokceada</a>
+    </footer>
+
+    <div class="mobile-cta" aria-label="Hızlı iletişim">
+      <a href="tel:+905322715859">Ara</a>
+      <a href="https://wa.me/905322715859" target="_blank" rel="noreferrer">WhatsApp</a>
+      <a href="index.html#iletisim">Konum</a>
+    </div>
+
+    <a
+      class="floating-instagram"
+      href="https://www.instagram.com/radikalsurfgokceada/"
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Radikal Surf School Instagram"
+    >
+      <img src="assets/img/instagram-logo.svg" alt="" />
+    </a>
+
+    <div class="promo-modal" data-promo hidden>
+      <div class="promo-backdrop" data-promo-close></div>
+      <div class="promo-card" role="dialog" aria-modal="true" aria-label="Radikal Surf School kampanya görseli">
+        <button class="promo-close" type="button" aria-label="Kampanya görselini kapat" data-promo-close>
+          ×
+        </button>
+        <img src="assets/img/campaign-popup.jpeg" alt="Radikal Surf School windsurf ve kitesurf kampanya afişi" />
+      </div>
+    </div>
+
+    <div class="lightbox" data-lightbox hidden>
+      <button class="lightbox-close" type="button" aria-label="Galeriyi kapat" data-lightbox-close>
+        Kapat
+      </button>
+      <img src="" alt="" data-lightbox-image />
+      <p data-lightbox-caption></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
